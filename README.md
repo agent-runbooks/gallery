@@ -2,7 +2,7 @@
 
 Ready-made runbooks for AI agents. Install a procedure, run it in your session, and adapt it to your work.
 
-A runbook is an [Agent Skill](https://agentskills.io) that an agent session runs step by step through subagents. How it works, and how to write your own: [agent-runbooks/skills](https://github.com/agent-runbooks/skills).
+A runbook is an [Agent Skill](https://agentskills.io) that an agent session runs step by step through subagents. How it works, and how to write your own: [agent-runbooks.github.io](https://agent-runbooks.github.io/).
 
 ## Runbooks
 
